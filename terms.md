@@ -7,4 +7,4 @@ By using it, the account owner agrees to: post only content they have the right 
 
 The app is provided "as is", without warranty. The owner may stop using it at any time.
 
-Contact: [your email]
+Contact: [myhumanfriend1@gmail.com]
