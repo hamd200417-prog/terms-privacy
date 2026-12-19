@@ -8,5 +8,3 @@ By using it, the account owner agrees to: post only content they have the right 
 The app is provided "as is", without warranty. The owner may stop using it at any time.
 
 Contact: [myhumanfriend1@gmail.com]
-[tiktokkz8Lp0d5UltEHXAAOgeK1K0vF1Jji1vh.txt](https://github.com/user-attachments/files/36575905/tiktokkz8Lp0d5UltEHXAAOgeK1K0vF1Jji1vh.txt)
-tiktok-developers-site-verification=kz8Lp0d5UltEHXAAOgeK1K0vF1Jji1vh
